@@ -1,142 +1,247 @@
-## Hi there 👋
+<!-- HEADER -->
 
-<!--
-**VedikaSapra/VedikaSapra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=gradient&customColorList=12,20,24,30&text=Vedika%20Sapra&fontSize=45&fontAlignY=35&animation=fadeIn&desc=Full%20Stack%20Developer%20|%20DevOps%20Explorer%20|%20Building%20Things%20That%20Break%20Professionally&descAlignY=55"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-# Hi, I'm Vedika 👋
+</div>
 
-### Full Stack Developer • DevOps Explorer • Building things that break... so I can make them better.
+<div align="center">
 
-```javascript
-const vedika = {
-    role: "Full Stack Developer",
-    languages: ["Python", "JavaScript", "C++", "Java"],
-    frontend: ["React", "HTML", "CSS"],
-    backend: ["Django", "Node.js"],
-    database: ["MongoDB", "PostgreSQL"],
-    devops: ["Docker", "CI/CD", "GitHub Actions"],
-    interests: [
-        "AI Projects",
-        "Computer Vision",
-        "DevOps",
-        "Automation",
-        "Building cool things at 2 AM"
-    ],
-    currentGoal: "Turning ideas into scalable products"
-};
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=27&duration=2500&pause=900&color=00D9FF&center=true&vCenter=true&width=900&lines=Hi+I'm+Vedika+%F0%9F%91%8B;Full+Stack+Developer;Django+%7C+React+%7C+DevOps;Docker+%7C+CI%2FCD+%7C+Automation;Building+systems+that+survive+production.;Debugging+my+code+and+my+life+choices." />
+
+</div>
+
+---
+
+# ⚡ System Status
+
+```yaml
+Name: Vedika Sapra
+
+Role:
+  - Full Stack Developer
+  - DevOps Learner
+  - Builder of projects that somehow become bigger than planned
+
+Current_State:
+  Brain: 87% Debugging
+  Docker: Running
+  CI/CD: Breaking then fixed
+  Sleep: Container not found
+
+Mission:
+  "Build scalable systems and survive deployments."
 ```
 
-## 🚀 About Me
+---
 
-I'm a developer who enjoys building systems that are fast, scalable, and occasionally make me question my life decisions during debugging.
+<img align="right" width="300" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif"/>
 
-💻 Full Stack Development
-⚙️ DevOps & Automation
-🐳 Containerization & CI/CD
-🧠 AI + Computer Vision Projects
-📈 Always learning. Always building.
+## 👩‍💻 About Me
+
+May it please the debugger.
+
+Allow me to introduce myself.
+
+Hi. I'm Vedika.
+
+I build full-stack applications.
+
+Then Docker breaks.
+
+Then CI/CD breaks.
+
+Then I fix Docker.
+
+Then CI/CD fixes itself out of fear.
 
 Currently exploring:
 
-* Microservices Architecture
-* Docker & Deployment Pipelines
-* System Design
-* Automation Workflows
-* Performance Optimization
+🐳 Docker Containerization
+
+⚙️ CI/CD Automation
+
+🚀 DevOps Pipelines
+
+🧠 AI + Computer Vision
+
+🌐 Django + React Systems
+
+📦 Microservices Architecture
+
+💻 Backend Engineering
 
 ---
 
-## 🛠 Tech Stack
-
-### Frontend
-
-React • JavaScript • HTML • CSS
-
-### Backend
-
-Django • Node.js • REST APIs
-
-### Databases
-
-MongoDB • PostgreSQL
-
-### DevOps & Tools
-
-Docker • Git • CI/CD • GitHub Actions
+## ⚒️ Tech Stack
 
 ### Languages
 
-Python • C++ • Java • JavaScript
+<p>
+
+<img src="https://skillicons.dev/icons?i=python,cpp,java,javascript"/>
+
+</p>
+
+### Frontend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=react,html,css"/>
+
+</p>
+
+### Backend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=django,nodejs"/>
+
+</p>
+
+### Databases
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql"/>
+
+</p>
+
+### DevOps Arsenal
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=docker,githubactions,linux,git,nginx"/>
+
+</p>
 
 ---
 
-## 🔥 Featured Projects
+# 🚀 Featured Projects
 
-### LuminaTask
+### 🐳 LuminaTask
 
-DevOps-enabled task management platform built with containerization, CI/CD automation, reverse proxy architecture, and scalable deployment workflows.
+Task management platform.
 
-### AI + Computer Vision Projects
+Dockerized.
 
-Building intelligent systems using AI models, automation workflows, and computer vision pipelines.
+Containerized.
 
-### Full Stack Applications
+CI/CD automated.
 
-Creating end-to-end products with modern frontend frameworks and backend systems.
+Frontend + Backend + Database + Nginx.
+
+Because manually deploying things builds character but destroys peace.
 
 ---
 
-## 📊 Developer Reality
+### 🤖 AI + OpenCV Projects
 
-```text
-99% Debugging
-1% Writing code
-100% "It worked yesterday."
+Building computer vision systems.
+
+Teaching machines to understand images.
+
+Meanwhile trying to understand why my code worked yesterday.
+
+---
+
+### ⚙️ DevOps Automation
+
+Docker.
+
+GitHub Actions.
+
+CI/CD pipelines.
+
+Microservices.
+
+Turning:
+
+```bash
+works on my machine
+```
+
+into:
+
+```bash
+works everywhere
 ```
 
 ---
 
-## 💡 Philosophy
+# 📊 GitHub Analytics
 
-"Code should solve problems, not create new ones."
+<p align="center">
 
-Also:
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-"If fixing one bug creates three more bugs, congratulations — you've unlocked software development."
+<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
 
----
+</p>
 
-## 📈 Current Mission
+<p align="center">
 
-Building impactful software.
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
 
-Learning scalable architecture.
-
-Making CI/CD pipelines happy.
-
-Trying not to deploy on Friday evenings.
+</p>
 
 ---
 
-## 🌟 Fun Fact
+# 💀 Developer Reality
 
-I containerized my application because:
+```text
 
-"Works on my machine" is not a deployment strategy.
+Me:
+"I'll only change one line."
+
+Application:
+"Interesting decision."
+
+Docker:
+"Permission denied."
+
+CI/CD:
+"Exit code: 1"
+
+Me:
+understandable have a nice day
+```
 
 ---
+
+## 🌱 Currently Learning
+
+Microservices
+
+Scalable Architecture
+
+Production Deployments
+
+Advanced DevOps
+
+System Design
+
+How to fix one bug without creating four more
+
+---
+
+## ☕ Philosophy
+
+"Code should solve problems."
+
+Preferably not create new ones.
+
+---
+
+<div align="center">
 
 ### Thanks for visiting.
 
-Now go explore repositories before I refactor them again.
+You scrolled this far.
+
+We're basically connected on LinkedIn already.
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient"/>
